@@ -3,3 +3,5 @@ dist/
 .env
 Next.js-brandlogos.net-OaGXgR.zip
 rough.html
+.Next
+*.env

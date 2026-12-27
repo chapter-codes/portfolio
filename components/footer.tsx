@@ -1,0 +1,3 @@
+import { Github, Linkedin, Mail } from "lucide-react";
+
+export function Footer() { return <footer className="footer"><div className="shell footer-inner"><div><p className="eyebrow">Have an idea?</p><h2>Let’s make it real.</h2></div><a className="button button-primary" href="mailto:nnannachurchill@gmail.com"><Mail size={17} /> Say hello</a><div className="footer-bottom"><span>© {new Date().getFullYear()} Churchill Nnanna</span><div className="socials"><a href="https://github.com/chapter-codes" aria-label="GitHub"><Github size={17} /></a><a href="https://linkedin.com/in/churchillnnanna" aria-label="LinkedIn"><Linkedin size={17} /></a></div></div></div></footer>; }
