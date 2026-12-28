@@ -19,5 +19,5 @@ export function ThemeToggle() {
     localStorage.setItem("theme", next ? "dark" : "light");
   }
 
-  return <button aria-label={`Switch to ${dark ? "light" : "dark"} mode`} onClick={toggle} className="theme-toggle">{dark ? <Sun size={15} /> : <Moon size={15} />}</button>;
+  return <button type="button" aria-label={`Switch to ${dark ? "light" : "dark"} mode`} onClick={toggle} className="theme-toggle">{dark ? <Sun size={15} /> : <Moon size={15} />}</button>;
 }

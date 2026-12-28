@@ -1,21 +1,26 @@
 /** @type {import('tailwindcss').Config} */
 module.exports = {
   darkMode: 'class',
-  content: ["./app/**/*.{js,ts,jsx,tsx,mdx}", "./components/**/*.{js,ts,jsx,tsx,mdx}"],
+  content: [
+    "./app/**/*.{js,ts,jsx,tsx,mdx}",
+    "./components/**/*.{js,ts,jsx,tsx,mdx}",
+    "./lib/**/*.{js,ts,jsx,tsx,mdx}",
+    "./pages/**/*.{js,ts,jsx,tsx,mdx}",
+  ],
   theme: {
-    extend: {},
-    fontFamily:{
-      'inter':['Inter', "sans-serif"],
-      'poppins':['Poppins', "sans-serif"],
-      'playpen':['Playpen Sans', 'cursive'],
-      'rubik':['Rubik', 'sans-serif'],
-      'quick-sand':['Quicksand', 'sans-serif'],
-      'ephesis':['Ephesis', 'sans-serif'],
-    }
+    extend: {
+      colors: {
+        ink: '#111827',
+        paper: '#f7f8fa',
+        navy: '#0e172a',
+        accent: '#3056d3',
+        'accent-dark': '#2447b7',
+      },
+      fontFamily: {
+        sans: ['Manrope', 'sans-serif'],
+        mono: ['DM Mono', 'monospace'],
+      },
+    },
   },
   plugins: [],
-}
-
-// font-family: 'Inter', sans-serif;
-// font-family: , cursive;
-// font-family: 'Rubik', sans-serif;
+};
