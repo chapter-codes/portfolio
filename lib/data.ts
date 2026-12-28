@@ -15,6 +15,7 @@ export const majorProjects: Project[] = [
 ];
 
 export const otherProjects: Project[] = [
+  { title: "Kashlabs", category: "UI/UX & branding", categoryTone: "indigo", description: "A creative studio portfolio for UI/UX design, graphics, and brand identity work, presented through a polished dark experience.", image: "/assets/images/screenshots/kash-labs.png", href: "https://kash-labs.vercel.app/" },
   { title: "Beejaytech", category: "In Progress", categoryTone: "amber", description: "A CAC registration platform helping businesses and entrepreneurs establish and manage their legal brand identity in Nigeria.", image: "/assets/images/screenshots/beejaytech.webp", href: "https://beejaytech.vercel.app" },
   { title: "Kash Juice", category: "Template", categoryTone: "indigo", description: "A stylish UI template for organic juice brands, showcasing fresh flavors like orange, strawberry, and blueberry.", image: "/assets/images/screenshots/kash-juice.webp", href: "https://kash-juice.vercel.app" },
   { title: "Spa Treatment", category: "Template", categoryTone: "indigo", description: "A clean and modern spa website template highlighting wellness services such as massage therapy, facials, and nail care.", image: "/assets/images/screenshots/spa.webp", href: "https://spa-treatment.vercel.app" },
